@@ -10,7 +10,7 @@ use Illuminate\Support\Facades\Route;
 
 //autentikált végpontok
 Route::middleware(['auth:sanctum'])->group(function () {
-    Route::get('/profile', [UserController::class, 'show2']);
+    Route::get('/profile', [UserController::class, 'show_auth']);
     // Kijelentkezés útvonal
     Route::post('/logout', [AuthenticatedSessionController::class, 'destroy']);
 });
