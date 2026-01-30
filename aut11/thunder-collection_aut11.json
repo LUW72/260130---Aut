@@ -1,0 +1,158 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "aut11",
+    "collectionId": "2942ce02-b445-460f-84cd-c9ac3c863e43",
+    "dateExported": "2024-10-03T21:10:23.945Z",
+    "version": "1.2",
+    "folders": [],
+    "requests": [
+        {
+            "_id": "344737d6-0419-4db8-bbd3-ca42c903cf02",
+            "colId": "2942ce02-b445-460f-84cd-c9ac3c863e43",
+            "containerId": "",
+            "name": "get users by admin",
+            "url": "api/admin/users",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2024-08-01T20:52:58.118Z",
+            "modified": "2024-10-03T21:08:23.288Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "7|GH4EbHlCDWkZ6rR9GoMxXUkfHOBiupsSaCPoR0t2014613ab"
+            }
+        },
+        {
+            "_id": "6dc1ce91-146f-4825-95db-36d05de87665",
+            "colId": "2942ce02-b445-460f-84cd-c9ac3c863e43",
+            "containerId": "",
+            "name": "loginuser",
+            "url": "api/login?email=test@example.com&password=abc123",
+            "method": "POST",
+            "sortNum": 20000,
+            "created": "2024-08-01T21:10:13.835Z",
+            "modified": "2024-09-19T11:03:35.130Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "params": [
+                {
+                    "name": "email",
+                    "value": "test@example.com",
+                    "isPath": false
+                },
+                {
+                    "name": "password",
+                    "value": "abc123",
+                    "isPath": false
+                }
+            ]
+        },
+        {
+            "_id": "cebce5e1-d8bb-459e-8c20-e78270419dbe",
+            "colId": "2942ce02-b445-460f-84cd-c9ac3c863e43",
+            "containerId": "",
+            "name": "get users",
+            "url": "api/user",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2024-08-05T13:32:40.712Z",
+            "modified": "2024-10-03T20:59:12.218Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "5|R3yFx1dUkc7AKJf9ifnCy8fj7ySvIrujKK6DE2HGaf5538ce"
+            }
+        },
+        {
+            "_id": "b97408cf-c9f2-41d8-959d-42bc3ac15785",
+            "colId": "2942ce02-b445-460f-84cd-c9ac3c863e43",
+            "containerId": "",
+            "name": "logoutuser",
+            "url": "api/logout",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2024-08-05T13:55:23.464Z",
+            "modified": "2024-10-03T21:03:16.635Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "6|5TJdsKmFgBKjrwYiNNU3NL5YMgp0eC7UUhfzqF2k5ecd5909"
+            }
+        },
+        {
+            "_id": "2bea5bef-6dc1-40b0-a412-96dfc439f0fb",
+            "colId": "2942ce02-b445-460f-84cd-c9ac3c863e43",
+            "containerId": "",
+            "name": "registerUser",
+            "url": "api/register",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2024-10-03T20:43:42.638Z",
+            "modified": "2024-10-03T20:49:15.651Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"name\": \"Test UserReg\",\n  \"role\": 1,\n  \"email\": \"testreg@example.com\",\n  \"password\": \"aa23zzzzzii\",\n  \"password_confirmation\": \"aa23zzzzzii\"\n}",
+                "form": []
+            }
+        },
+        {
+            "_id": "28c4153c-c36a-44cd-9302-22e0f3c4f232",
+            "colId": "2942ce02-b445-460f-84cd-c9ac3c863e43",
+            "containerId": "",
+            "name": "loginuserBreeze",
+            "url": "api/login",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2024-10-03T20:51:47.753Z",
+            "modified": "2024-10-03T20:55:57.971Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "application/json"
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"email\": \"testreg@example.com\",\n  \"password\": \"aa23zzzzzii\"\n}",
+                "form": []
+            }
+        }
+    ],
+    "settings": {
+        "headers": [
+            {
+                "name": "Accept",
+                "value": "application/json"
+            }
+        ],
+        "options": {
+            "baseUrl": "http://localhost:8000/"
+        }
+    },
+    "ref": "UzDAMI1qDLwjrI82mrzEitH9cA2EJF33998ZJGVRfKwv5tCvodZbjHi714zXi5zQC5RJBnw8PhZyGIxVfsFdSg"
+}
